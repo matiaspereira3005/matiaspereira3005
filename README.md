@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there! 👋 I'm Matias Pereira
 
-<!--
-**matiaspereira3005/matiaspereira3005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer
 
-Here are some ideas to get you started:
+🔧 Backend developer specializing in Python, VB.NET & database optimization
+🤖 Passionate about AI/ML algorithms and Data Science
+🏗️ Building robust systems with Flask, SQL Server & Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently exploring: Software architecture, RESTful APIs & microservices
+📚 Always learning: ML algorithms, neural networks, predictive modeling
+
+💼 IT Assistant @ Warehousing Valle Grande S.A.
+📫 matiaspereira3005@gmail.com | 🔗 linkedin.com/in/matiaspereirab
