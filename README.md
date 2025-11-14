@@ -1,13 +1,12 @@
 ## Hi there! 👋 I'm Matias Pereira
 
-💻 Software Developer
+💻 Software Developer<br>
+🔧 Backend developer specializing in Python, VB.NET & database optimization<br>
+🤖 Passionate about AI/ML algorithms and Data Science<br>
+🏗️ Building robust systems with Flask, SQL Server & Docker<br>
 
-🔧 Backend developer specializing in Python, VB.NET & database optimization
-🤖 Passionate about AI/ML algorithms and Data Science
-🏗️ Building robust systems with Flask, SQL Server & Docker
+🌱 Currently exploring: Software architecture, RESTful APIs & microservices<br>
+📚 Always learning: ML algorithms, neural networks, predictive modeling<br>
 
-🌱 Currently exploring: Software architecture, RESTful APIs & microservices
-📚 Always learning: ML algorithms, neural networks, predictive modeling
-
-💼 IT Assistant @ Warehousing Valle Grande S.A.
+💼 IT Assistant @ Warehousing Valle Grande S.A.<br>
 📫 matiaspereira3005@gmail.com | 🔗 linkedin.com/in/matiaspereirab
